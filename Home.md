@@ -1,4 +1,4 @@
-A simple Kanban board serve as a todo list. 
+A simple Kanban board backed by Firebase which can be used as a to-do list.
 
 Features include:
 - Task classification to 3 stages.
